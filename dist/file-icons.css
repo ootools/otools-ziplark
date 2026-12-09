@@ -1,0 +1,280 @@
+/* ==========================================================================
+ * file-icons.css — 多格式文件图标（内嵌 SVG data URI）
+ * 图标来源：vscode-material-icon-theme (PKief), MIT License,
+ *   https://github.com/PKief/vscode-material-icon-theme
+ * 由 scripts/gen-file-icons.py 生成，勿手改。每个图标保留原始多色 Material
+ * 配色，明暗主题下均清晰。归档族共用 zip 图标语义，具体格式由文件名区分。
+ * ========================================================================== */
+
+:root {
+  --fico-audio: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#ef5350"%20d="M16%202a14%2014%200%201%200%2014%2014A14%2014%200%200%200%2016%202m6%2010h-4v8a4%204%200%201%201-4-4%203.96%203.96%200%200%201%202%20.555V8h6Z"/></svg>");
+  --fico-css: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#7e57c2"%20d="M20%2018h-2v-2h-2v2c0%20.193%200%20.703%201.254%201.033A3.345%203.345%200%200%201%2020%2022h2v2h2v-2c0-.388-.562-.851-1.254-1.034C20.356%2020.34%2020%2018.84%2020%2018m-3.254%202.966C14.356%2020.34%2014%2018.84%2014%2018h-2v-2h-2v8h2v-2h4v2h2v-2c0-.388-.562-.851-1.254-1.034"/><path%20fill="#7e57c2"%20d="M24%204H4v20a4%204%200%200%200%204%204h16.16A3.84%203.84%200%200%200%2028%2024.16V8a4%204%200%200%200-4-4m2%2014h-2v-2h-2v2c0%20.193%200%20.703%201.254%201.033A3.345%203.345%200%200%201%2026%2022v2a2%202%200%200%201-2%202h-2a2%202%200%200%201-2-2%202%202%200%200%201-2%202h-2a2%202%200%200%201-2-2%202%202%200%200%201-2%202h-2a2%202%200%200%201-2-2v-8a2%202%200%200%201%202-2h2a2%202%200%200%201%202%202%202%202%200%200%201%202-2h2a2%202%200%200%201%202%202%202%202%200%200%201%202-2h2a2%202%200%200%201%202%202Z"/></svg>");
+  --fico-database: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#ffca28"%20d="M16%2024c-5.525%200-10-.9-10-2v4c0%201.1%204.475%202%2010%202s10-.9%2010-2v-4c0%201.1-4.475%202-10%202m0-8c-5.525%200-10-.9-10-2v4c0%201.1%204.475%202%2010%202s10-.9%2010-2v-4c0%201.1-4.475%202-10%202m0-12C10.477%204%206%204.895%206%206v4c0%201.1%204.475%202%2010%202s10-.9%2010-2V6c0-1.105-4.477-2-10-2"/></svg>");
+  --fico-document: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20fill="none"%20viewBox="0%200%2024%2024"><path%20d="M0%200h24v24H0z"/><path%20fill="#42a5f5"%20d="M8%2016h8v2H8zm0-4h8v2H8zm6-10H6c-1.1%200-2%20.9-2%202v16c0%201.1.89%202%201.99%202H18c1.1%200%202-.9%202-2V8zm4%2018H6V4h7v5h5z"/></svg>");
+  --fico-go: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#00acc1"%20d="M2%2012h4v2H2zm-2%204h6v2H0zm4%204h2v2H4zm16.954-5H14v3h3.239a4.42%204.42%200%200%201-3.531%202%202.65%202.65%200%200%201-2.053-.858%202.86%202.86%200%200%201-.628-2.28A4.515%204.515%200%200%201%2015.292%2013a2.73%202.73%200%200%201%201.749.584l2.962-1.185A5.6%205.6%200%200%200%2015.292%2010a7.526%207.526%200%200%200-7.243%206.5%205.614%205.614%200%200%200%205.659%206.5%207.526%207.526%200%200%200%207.243-6.5%206.4%206.4%200%200%200%20.003-1.5"/><path%20fill="#00acc1"%20d="M26.292%2010a7.526%207.526%200%200%200-7.243%206.5%205.614%205.614%200%200%200%205.659%206.5%207.526%207.526%200%200%200%207.243-6.5%205.614%205.614%200%200%200-5.659-6.5m2.681%206.137A4.515%204.515%200%200%201%2024.708%2020a2.65%202.65%200%200%201-2.053-.858%202.86%202.86%200%200%201-.628-2.28A4.515%204.515%200%200%201%2026.292%2013a2.65%202.65%200%200%201%202.053.858%202.86%202.86%200%200%201%20.628%202.28Z"/></svg>");
+  --fico-html: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#e65100"%20d="m4%204%202%2022%2010%202%2010-2%202-22Zm19.72%207H11.28l.29%203h11.86l-.802%209.335L15.99%2025l-6.635-1.646L8.93%2019h3.02l.19%202%203.86.77%203.84-.77.29-4H8.84L8%208h16Z"/></svg>");
+  --fico-image: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2016%2016"><path%20fill="#26a69a"%20d="M8.5%206h4l-4-4zM3.875%201H9.5l4%204v8.6c0%20.773-.616%201.4-1.375%201.4h-8.25c-.76%200-1.375-.627-1.375-1.4V2.4c0-.777.612-1.4%201.375-1.4M4%2013.6h8V8l-2.625%202.8L8%209.4zm1.25-7.7c-.76%200-1.375.627-1.375%201.4s.616%201.4%201.375%201.4c.76%200%201.375-.627%201.375-1.4S6.009%205.9%205.25%205.9"/></svg>");
+  --fico-jar: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#f44336"%20d="M22%2010h2v4h-2z"/><path%20fill="#f44336"%20d="M28%202H4a2%202%200%200%200-2%202v24a2%202%200%200%200%202%202h24a2%202%200%200%200%202-2V4a2%202%200%200%200-2-2m-2%2012a2%202%200%200%201-2%202h-2v4a4%204%200%200%201-4%204h-8a4%204%200%200%201-4-4V8h18a2%202%200%200%201%202%202Z"/></svg>");
+  --fico-java: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#f44336"%20d="M4%2026h24v2H4zM28%204H7a1%201%200%200%200-1%201v13a4%204%200%200%200%204%204h10a4%204%200%200%200%204-4v-4h4a2%202%200%200%200%202-2V6a2%202%200%200%200-2-2m0%208h-4V6h4Z"/></svg>");
+  --fico-javascript: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2016%2016"><path%20fill="#ffca28"%20d="M2%202v12h12V2zm6%206h1v4a1.003%201.003%200%200%201-1%201H7a1.003%201.003%200%200%201-1-1v-1h1v1h1zm3%200h2v1h-2v1h1a1.003%201.003%200%200%201%201%201v1a1.003%201.003%200%200%201-1%201h-2v-1h2v-1h-1a1.003%201.003%200%200%201-1-1V9a1.003%201.003%200%200%201%201-1"/></svg>");
+  --fico-json: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%20-960%20960%20960"><path%20fill="#f9a825"%20d="M560-160v-80h120q17%200%2028.5-11.5T720-280v-80q0-38%2022-69t58-44v-14q-36-13-58-44t-22-69v-80q0-17-11.5-28.5T680-720H560v-80h120q50%200%2085%2035t35%2085v80q0%2017%2011.5%2028.5T840-560h40v160h-40q-17%200-28.5%2011.5T800-360v80q0%2050-35%2085t-85%2035zm-280%200q-50%200-85-35t-35-85v-80q0-17-11.5-28.5T120-400H80v-160h40q17%200%2028.5-11.5T160-600v-80q0-50%2035-85t85-35h120v80H280q-17%200-28.5%2011.5T240-680v80q0%2038-22%2069t-58%2044v14q36%2013%2058%2044t22%2069v80q0%2017%2011.5%2028.5T280-240h120v80z"/></svg>");
+  --fico-markdown: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#42a5f5"%20d="m14%2010-4%203.5L6%2010H4v12h4v-6l2%202%202-2v6h4V10zm12%206v-6h-4v6h-4l6%208%206-8z"/></svg>");
+  --fico-pdf: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2024%2024"><path%20fill="#ef5350"%20d="M13%209h5.5L13%203.5zM6%202h8l6%206v12a2%202%200%200%201-2%202H6a2%202%200%200%201-2-2V4a2%202%200%200%201%202-2m4.93%2010.44c.41.9.93%201.64%201.53%202.15l.41.32c-.87.16-2.07.44-3.34.93l-.11.04.5-1.04c.45-.87.78-1.66%201.01-2.4m6.48%203.81c.18-.18.27-.41.28-.66.03-.2-.02-.39-.12-.55-.29-.47-1.04-.69-2.28-.69l-1.29.07-.87-.58c-.63-.52-1.2-1.43-1.6-2.56l.04-.14c.33-1.33.64-2.94-.02-3.6a.85.85%200%200%200-.61-.24h-.24c-.37%200-.7.39-.79.77-.37%201.33-.15%202.06.22%203.27v.01c-.25.88-.57%201.9-1.08%202.93l-.96%201.8-.89.49c-1.2.75-1.77%201.59-1.88%202.12-.04.19-.02.36.05.54l.03.05.48.31.44.11c.81%200%201.73-.95%202.97-3.07l.18-.07c1.03-.33%202.31-.56%204.03-.75%201.03.51%202.24.74%203%20.74.44%200%20.74-.11.91-.3m-.41-.71.09.11c-.01.1-.04.11-.09.13h-.04l-.19.02c-.46%200-1.17-.19-1.9-.51.09-.1.13-.1.23-.1%201.4%200%201.8.25%201.9.35M7.83%2017c-.65%201.19-1.24%201.85-1.69%202%20.05-.38.5-1.04%201.21-1.69zm3.02-6.91c-.23-.9-.24-1.63-.07-2.05l.07-.12.15.05c.17.24.19.56.09%201.1l-.03.16-.16.82z"/></svg>");
+  --fico-powerpoint: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2024%2024"><path%20fill="#e64a19"%20d="M6%202h8l6%206v12a2%202%200%200%201-2%202H6a2%202%200%200%201-2-2V4a2%202%200%200%201%202-2m7%201.5V9h5.5zM8%2011v2h1v6H8v1h4v-1h-1v-2h2a3%203%200%200%200%203-3%203%203%200%200%200-3-3zm5%202a1%201%200%200%201%201%201%201%201%200%200%201-1%201h-2v-2z"/></svg>");
+  --fico-python: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2024%2024"><path%20fill="#0288d1"%20d="M9.86%202A2.86%202.86%200%200%200%207%204.86v1.68h4.29c.39%200%20.71.57.71.96H4.86A2.86%202.86%200%200%200%202%2010.36v3.781a2.86%202.86%200%200%200%202.86%202.86h1.18v-2.68a2.85%202.85%200%200%201%202.85-2.86h5.25c1.58%200%202.86-1.271%202.86-2.851V4.86A2.86%202.86%200%200%200%2014.14%202zm-.72%201.61c.4%200%20.72.12.72.71s-.32.891-.72.891c-.39%200-.71-.3-.71-.89s.32-.711.71-.711"/><path%20fill="#fdd835"%20d="M17.959%207v2.68a2.85%202.85%200%200%201-2.85%202.859H9.86A2.85%202.85%200%200%200%207%2015.389v3.75a2.86%202.86%200%200%200%202.86%202.86h4.28A2.86%202.86%200%200%200%2017%2019.14v-1.68h-4.291c-.39%200-.709-.57-.709-.96h7.14A2.86%202.86%200%200%200%2022%2013.64V9.86A2.86%202.86%200%200%200%2019.14%207zM8.32%2011.513l-.004.004.038-.004zm6.54%207.276c.39%200%20.71.3.71.89a.71.71%200%200%201-.71.71c-.4%200-.72-.12-.72-.71s.32-.89.72-.89"/></svg>");
+  --fico-rust: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#ff7043"%20d="m30%2012-4-2V6h-4l-2-4-4%202-4-2-2%204H6v4l-4%202%202%204-2%204%204%202v4h4l2%204%204-2%204%202%202-4h4v-4l4-2-2-4ZM6%2016a9.9%209.9%200%200%201%20.842-4H10v8H6.842A9.9%209.9%200%200%201%206%2016m10%2010a9.98%209.98%200%200%201-7.978-4H16v-2h-2v-2h4c.819.819.297%202.308%201.179%203.37a1.89%201.89%200%200%200%201.46.63h3.34A9.98%209.98%200%200%201%2016%2026m-2-12v-2h4a1%201%200%200%201%200%202Zm11.158%206H24a2.006%202.006%200%200%201-2-2%202%202%200%200%200-2-2%203%203%200%200%200%203-3q0-.08-.004-.161A3.115%203.115%200%200%200%2019.83%2010H8.022a9.986%209.986%200%200%201%2017.136%2010"/></svg>");
+  --fico-svg: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#ffb300"%20d="M29.168%2014.03a2.7%202.7%200%200%200-1.968-.83%202.51%202.51%200%200%200-1.929.8h-4.443l3.078-3.078a2.835%202.835%200%200%200%202.857-2.842%202.6%202.6%200%200%200-.831-1.969%202.82%202.82%200%200%200-2.014-.788%202.67%202.67%200%200%200-1.968.788%202.36%202.36%200%200%200-.812%201.922L18%2011.17V6.726a2.51%202.51%200%200%200%20.8-1.929%202.7%202.7%200%200%200-.832-1.968%202.745%202.745%200%200%200-3.936%200%202.7%202.7%200%200%200-.832%201.968%202.51%202.51%200%200%200%20.8%201.93v4.443l-3.138-3.138a2.36%202.36%200%200%200-.812-1.922%202.66%202.66%200%200%200-1.968-.788%202.83%202.83%200%200%200-2.014.788%202.6%202.6%200%200%200-.831%201.969%202.74%202.74%200%200%200%20.831%202.013%202.8%202.8%200%200%200%202.026.829l3.078%203.078H6.729a2.51%202.51%200%200%200-1.929-.8%202.7%202.7%200%200%200-1.968.831%202.745%202.745%200%200%200%200%203.937%202.7%202.7%200%200%200%201.968.832%202.51%202.51%200%200%200%201.929-.8h4.443l-3.078%203.077a2.835%202.835%200%200%200-2.857%202.842%202.6%202.6%200%200%200%20.831%201.969%202.82%202.82%200%200%200%202.014.788%202.67%202.67%200%200%200%201.968-.788%202.36%202.36%200%200%200%20.812-1.922L14%2020.827v4.444a2.51%202.51%200%200%200-.8%201.929%202.784%202.784%200%200%200%204.768%201.968A2.7%202.7%200%200%200%2018.8%2027.2a2.51%202.51%200%200%200-.8-1.929v-4.444l3.138%203.138a2.36%202.36%200%200%200%20.812%201.922%202.66%202.66%200%200%200%201.968.788%202.83%202.83%200%200%200%202.014-.788%202.6%202.6%200%200%200%20.831-1.969%202.74%202.74%200%200%200-.831-2.013%202.8%202.8%200%200%200-2.026-.829L20.828%2018h4.443a2.51%202.51%200%200%200%201.93.8%202.784%202.784%200%200%200%201.967-4.769Z"/></svg>");
+  --fico-typescript: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20xml:space="preserve"%20viewBox="0%200%2016%2016"><path%20fill="#0288d1"%20d="M2%202v12h12V2zm4%206h3v1H8v4H7V9H6zm5%200h2v1h-2v1h1a1.003%201.003%200%200%201%201%201v1a1.003%201.003%200%200%201-1%201h-2v-1h2v-1h-1a1.003%201.003%200%200%201-1-1V9a1.003%201.003%200%200%201%201-1"/></svg>");
+  --fico-video: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2032%2032"><path%20fill="#ff9800"%20d="m24%206%202%206h-4l-2-6h-3l2%206h-4l-2-6h-3l2%206H8L6%206H5a3%203%200%200%200-3%203v14a3%203%200%200%200%203%203h22a3%203%200%200%200%203-3V6Z"/></svg>");
+  --fico-word: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2024%2024"><path%20fill="#01579b"%20d="M6%202h8l6%206v12a2%202%200%200%201-2%202H6a2%202%200%200%201-2-2V4a2%202%200%200%201%202-2m7%201.5V9h5.5zM7%2013l1.5%207h2l1.5-3%201.5%203h2l1.5-7h1v-2h-4v2h1l-.9%204.2L13%2015h-2l-1.1%202.2L9%2013h1v-2H6v2z"/></svg>");
+  --fico-xml: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2024%2024"><path%20fill="#8bc34a"%20d="M13%209h5.5L13%203.5zM6%202h8l6%206v12a2%202%200%200%201-2%202H6a2%202%200%200%201-2-2V4c0-1.11.89-2%202-2m.12%2013.5%203.74%203.74%201.42-1.41-2.33-2.33%202.33-2.33-1.42-1.41zm11.16%200-3.74-3.74-1.42%201.41%202.33%202.33-2.33%202.33%201.42%201.41z"/></svg>");
+  --fico-yaml: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2024%2024"><path%20fill="#ff5252"%20d="M13%209h5.5L13%203.5zM6%202h8l6%206v12c0%201.1-.9%202-2%202H6c-1.1%200-2-.9-2-2V4c0-1.1.9-2%202-2m12%2016v-2H9v2zm-4-4v-2H6v2z"/></svg>");
+  --fico-zip: url("data:image/svg+xml,<svg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2024%2024"><path%20fill="#afb42b"%20d="M14%2017h-2v-2h-2v-2h2v2h2m0-6h-2v2h2v2h-2v-2h-2V9h2V7h-2V5h2v2h2m5-4H5c-1.11%200-2%20.89-2%202v14a2%202%200%200%200%202%202h14a2%202%200%200%200%202-2V5a2%202%200%200%200-2-2"/></svg>");
+}
+
+/* 文件图标：覆盖 skin.css 的单色 mask，改用真实多色 SVG（作用在 ::before） */
+.ricon::before, .zl-input-icon::before {
+  background-color: transparent !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.ricon.ext-aac::before,
+.ricon.ext-flac::before,
+.ricon.ext-m4a::before,
+.ricon.ext-mp3::before,
+.ricon.ext-ogg::before,
+.ricon.ext-wav::before,
+.ricon.ext-wma::before,
+.zl-input-icon.ext-aac::before,
+.zl-input-icon.ext-flac::before,
+.zl-input-icon.ext-m4a::before,
+.zl-input-icon.ext-mp3::before,
+.zl-input-icon.ext-ogg::before,
+.zl-input-icon.ext-wav::before,
+.zl-input-icon.ext-wma::before { background-image: var(--fico-audio) !important; }
+
+.ricon.ext-css::before,
+.ricon.ext-less::before,
+.ricon.ext-scss::before,
+.zl-input-icon.ext-css::before,
+.zl-input-icon.ext-less::before,
+.zl-input-icon.ext-scss::before { background-image: var(--fico-css) !important; }
+
+.ricon.ext-db::before,
+.ricon.ext-sql::before,
+.ricon.ext-sqlite::before,
+.zl-input-icon.ext-db::before,
+.zl-input-icon.ext-sql::before,
+.zl-input-icon.ext-sqlite::before { background-image: var(--fico-database) !important; }
+
+.ricon.ext-csv::before,
+.ricon.ext-epub::before,
+.ricon.ext-ods::before,
+.ricon.ext-txt::before,
+.ricon.ext-xls::before,
+.ricon.ext-xlsx::before,
+.zl-input-icon.ext-csv::before,
+.zl-input-icon.ext-epub::before,
+.zl-input-icon.ext-ods::before,
+.zl-input-icon.ext-txt::before,
+.zl-input-icon.ext-xls::before,
+.zl-input-icon.ext-xlsx::before { background-image: var(--fico-document) !important; }
+
+.ricon.ext-go::before,
+.zl-input-icon.ext-go::before { background-image: var(--fico-go) !important; }
+
+.ricon.ext-htm::before,
+.ricon.ext-html::before,
+.zl-input-icon.ext-htm::before,
+.zl-input-icon.ext-html::before { background-image: var(--fico-html) !important; }
+
+.ricon.ext-avif::before,
+.ricon.ext-bmp::before,
+.ricon.ext-cb7::before,
+.ricon.ext-cbr::before,
+.ricon.ext-cbt::before,
+.ricon.ext-cbz::before,
+.ricon.ext-gif::before,
+.ricon.ext-ico::before,
+.ricon.ext-jpeg::before,
+.ricon.ext-jpg::before,
+.ricon.ext-png::before,
+.ricon.ext-webp::before,
+.zl-input-icon.ext-avif::before,
+.zl-input-icon.ext-bmp::before,
+.zl-input-icon.ext-cb7::before,
+.zl-input-icon.ext-cbr::before,
+.zl-input-icon.ext-cbt::before,
+.zl-input-icon.ext-cbz::before,
+.zl-input-icon.ext-gif::before,
+.zl-input-icon.ext-ico::before,
+.zl-input-icon.ext-jpeg::before,
+.zl-input-icon.ext-jpg::before,
+.zl-input-icon.ext-png::before,
+.zl-input-icon.ext-webp::before { background-image: var(--fico-image) !important; }
+
+.ricon.ext-aab::before,
+.ricon.ext-apk::before,
+.ricon.ext-ar::before,
+.ricon.ext-cab::before,
+.ricon.ext-cpgz::before,
+.ricon.ext-cpio::before,
+.ricon.ext-crx::before,
+.ricon.ext-deb::before,
+.ricon.ext-ear::before,
+.ricon.ext-ipa::before,
+.ricon.ext-ipk::before,
+.ricon.ext-iso::before,
+.ricon.ext-jar::before,
+.ricon.ext-mpkg::before,
+.ricon.ext-pkg::before,
+.ricon.ext-rpm::before,
+.ricon.ext-safariextz::before,
+.ricon.ext-srpm::before,
+.ricon.ext-udeb::before,
+.ricon.ext-vsix::before,
+.ricon.ext-war::before,
+.ricon.ext-xapk::before,
+.ricon.ext-xar::before,
+.ricon.ext-xip::before,
+.ricon.ext-xpi::before,
+.zl-input-icon.ext-aab::before,
+.zl-input-icon.ext-apk::before,
+.zl-input-icon.ext-ar::before,
+.zl-input-icon.ext-cab::before,
+.zl-input-icon.ext-cpgz::before,
+.zl-input-icon.ext-cpio::before,
+.zl-input-icon.ext-crx::before,
+.zl-input-icon.ext-deb::before,
+.zl-input-icon.ext-ear::before,
+.zl-input-icon.ext-ipa::before,
+.zl-input-icon.ext-ipk::before,
+.zl-input-icon.ext-iso::before,
+.zl-input-icon.ext-jar::before,
+.zl-input-icon.ext-mpkg::before,
+.zl-input-icon.ext-pkg::before,
+.zl-input-icon.ext-rpm::before,
+.zl-input-icon.ext-safariextz::before,
+.zl-input-icon.ext-srpm::before,
+.zl-input-icon.ext-udeb::before,
+.zl-input-icon.ext-vsix::before,
+.zl-input-icon.ext-war::before,
+.zl-input-icon.ext-xapk::before,
+.zl-input-icon.ext-xar::before,
+.zl-input-icon.ext-xip::before,
+.zl-input-icon.ext-xpi::before { background-image: var(--fico-jar) !important; }
+
+.ricon.ext-java::before,
+.zl-input-icon.ext-java::before { background-image: var(--fico-java) !important; }
+
+.ricon.ext-cjs::before,
+.ricon.ext-js::before,
+.ricon.ext-mjs::before,
+.zl-input-icon.ext-cjs::before,
+.zl-input-icon.ext-js::before,
+.zl-input-icon.ext-mjs::before { background-image: var(--fico-javascript) !important; }
+
+.ricon.ext-json::before,
+.zl-input-icon.ext-json::before { background-image: var(--fico-json) !important; }
+
+.ricon.ext-markdown::before,
+.ricon.ext-md::before,
+.zl-input-icon.ext-markdown::before,
+.zl-input-icon.ext-md::before { background-image: var(--fico-markdown) !important; }
+
+.ricon.ext-pdf::before,
+.zl-input-icon.ext-pdf::before { background-image: var(--fico-pdf) !important; }
+
+.ricon.ext-odp::before,
+.ricon.ext-ppt::before,
+.ricon.ext-pptx::before,
+.zl-input-icon.ext-odp::before,
+.zl-input-icon.ext-ppt::before,
+.zl-input-icon.ext-pptx::before { background-image: var(--fico-powerpoint) !important; }
+
+.ricon.ext-egg::before,
+.ricon.ext-py::before,
+.ricon.ext-whl::before,
+.zl-input-icon.ext-egg::before,
+.zl-input-icon.ext-py::before,
+.zl-input-icon.ext-whl::before { background-image: var(--fico-python) !important; }
+
+.ricon.ext-rs::before,
+.zl-input-icon.ext-rs::before { background-image: var(--fico-rust) !important; }
+
+.ricon.ext-svg::before,
+.zl-input-icon.ext-svg::before { background-image: var(--fico-svg) !important; }
+
+.ricon.ext-ts::before,
+.ricon.ext-tsx::before,
+.zl-input-icon.ext-ts::before,
+.zl-input-icon.ext-tsx::before { background-image: var(--fico-typescript) !important; }
+
+.ricon.ext-avi::before,
+.ricon.ext-flv::before,
+.ricon.ext-mkv::before,
+.ricon.ext-mov::before,
+.ricon.ext-mp4::before,
+.ricon.ext-webm::before,
+.ricon.ext-wmv::before,
+.zl-input-icon.ext-avi::before,
+.zl-input-icon.ext-flv::before,
+.zl-input-icon.ext-mkv::before,
+.zl-input-icon.ext-mov::before,
+.zl-input-icon.ext-mp4::before,
+.zl-input-icon.ext-webm::before,
+.zl-input-icon.ext-wmv::before { background-image: var(--fico-video) !important; }
+
+.ricon.ext-doc::before,
+.ricon.ext-docx::before,
+.ricon.ext-odt::before,
+.ricon.ext-rtf::before,
+.zl-input-icon.ext-doc::before,
+.zl-input-icon.ext-docx::before,
+.zl-input-icon.ext-odt::before,
+.zl-input-icon.ext-rtf::before { background-image: var(--fico-word) !important; }
+
+.ricon.ext-xml::before,
+.zl-input-icon.ext-xml::before { background-image: var(--fico-xml) !important; }
+
+.ricon.ext-yaml::before,
+.ricon.ext-yml::before,
+.zl-input-icon.ext-yaml::before,
+.zl-input-icon.ext-yml::before { background-image: var(--fico-yaml) !important; }
+
+.ricon.ext-7z::before,
+.ricon.ext-bz2::before,
+.ricon.ext-gz::before,
+.ricon.ext-lz4::before,
+.ricon.ext-nupkg::before,
+.ricon.ext-rar::before,
+.ricon.ext-tar::before,
+.ricon.ext-tbz2::before,
+.ricon.ext-tgz::before,
+.ricon.ext-tlz4::before,
+.ricon.ext-txz::before,
+.ricon.ext-tzst::before,
+.ricon.ext-xz::before,
+.ricon.ext-z::before,
+.ricon.ext-zip::before,
+.ricon.ext-zst::before,
+.zl-input-icon.ext-7z::before,
+.zl-input-icon.ext-bz2::before,
+.zl-input-icon.ext-gz::before,
+.zl-input-icon.ext-lz4::before,
+.zl-input-icon.ext-nupkg::before,
+.zl-input-icon.ext-rar::before,
+.zl-input-icon.ext-tar::before,
+.zl-input-icon.ext-tbz2::before,
+.zl-input-icon.ext-tgz::before,
+.zl-input-icon.ext-tlz4::before,
+.zl-input-icon.ext-txz::before,
+.zl-input-icon.ext-tzst::before,
+.zl-input-icon.ext-xz::before,
+.zl-input-icon.ext-z::before,
+.zl-input-icon.ext-zip::before,
+.zl-input-icon.ext-zst::before { background-image: var(--fico-zip) !important; }

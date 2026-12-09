@@ -217,9 +217,54 @@
     }
   }
 
+  /* ---- host contextMenu action intent (system right-click) ----
+   * 宿主统一右键菜单点击后，argv 的 --otools-context token 被宿主收敛成
+   * `otools://plugin/<uuid>/panel?contextAction=<id>` deep-link，经主窗口 bind
+   * 进 mailbox，并对本 webview emit `otools:deep-link-ready`。这里 consume 出
+   * 动作 id，emitLocal 给 skin 层；文件列表仍走原有的 onOtoolsOpenFile 通道。
+   * 两个事件在 skin/context-menu.js 里配对执行。
+   */
+  async function consumeContextAction() {
+    var api = hostApi();
+    if (!api || typeof api.invoke !== 'function') return;
+    try {
+      var links = await api.invoke('otools_host_deep_link_consume', {});
+      if (!Array.isArray(links)) return;
+      links.forEach(function (item) {
+        var params = item && item.params;
+        var action = params && params.contextAction;
+        var id = Array.isArray(action) ? action[0] : action;
+        if (typeof id === 'string' && id && /^[A-Za-z0-9_-]+$/.test(id)) {
+          emitLocal('ziplark-context-action', id);
+        }
+      });
+    } catch (error) {
+      log('deep_link_consume failed: ' + String(error && error.message || error));
+    }
+  }
+
+  async function startContextActionListener() {
+    try {
+      var rt = await import('./sdk/runtime.js');
+      if (typeof rt.listenTauri !== 'function') return;
+      var jobs = knockListenerTargets().map(function (target) {
+        return rt.listenTauri('otools:deep-link-ready', function () {
+          void consumeContextAction();
+        }, { target: target }).catch(function (error) {
+          log('deep-link-ready listener -> ' + target.kind + ' failed: ' + String(error));
+        });
+      });
+      await Promise.all(jobs);
+      // 启动期兜底：若 bind 早于 listener 注册，直接 consume 一次。
+      void consumeContextAction();
+    } catch (error) {
+      log('context action listener unavailable: ' + String(error && error.message || error));
+    }
+  }
+
   /* ---- OS "open with" / file association delivery ----
    * plugin.json declares `fileAssociations`; the host routes a double-clicked
-   * archive to us via `otools-open-file` + `otools_consume_open_files`.
+   * archive to us via `otools-open-file` + `otools_consume_open_files`。
    * 两条来源（SDK 工厂回调：URL 参数 + 启动期 consume；以及敲门直连监听）都汇入
    * deliverOpenPath 本地投递——push_open_file → poll_events 广播链已退役
    * （多表面会各开一次），dylib 的方法保留但闲置。
@@ -290,6 +335,7 @@
     startNativeEvents();
     startOpenFileDelivery();
     startKnockListener();
+    startContextActionListener();
     startDragEvents();
   }
 
@@ -338,6 +384,7 @@
     recentDeliveries: recentDeliveries,
     handleOtoolsOpenFile: handleOtoolsOpenFile,
     consumeOpenFiles: consumeOpenFiles,
+    consumeContextAction: consumeContextAction,
     knockListenerTargets: knockListenerTargets,
   };
 })();

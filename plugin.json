@@ -12,8 +12,6 @@
   "devUrl": "http://127.0.0.1:6571",
   "quickDev": true,
   "openMode": "panel",
-  "panelWidth": 1120,
-  "panelHeight": 780,
   "openInBrowser": false,
   "hasAd": false,
   "inPluginPurchase": false,
@@ -23,6 +21,22 @@
     "ziplark", "unzip", "解包", "打包", "分卷", "密码"
   ],
   "screenshots": [],
+  "contextMenu": [
+    {
+      "id": "extract-here",
+      "label": "Extract here with Ziplark",
+      "labelCN": "用 Ziplark 解压到此处",
+      "accepts": ["zip", "rar", "7z", "tar", "gz", "tgz", "bz2", "xz", "zst", "iso", "cab", "jar", "apk", "epub"],
+      "multi": false
+    },
+    {
+      "id": "open",
+      "label": "Open with Ziplark",
+      "labelCN": "用 Ziplark 打开",
+      "accepts": ["*"],
+      "multi": false
+    }
+  ],
   "native": {
     "enabled": true,
     "libDir": "lib",

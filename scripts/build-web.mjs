@@ -16,6 +16,8 @@ const IMPORT_MAP = `    <script type="importmap">
       {"imports":{"@tauri-apps/api/dpi":"./sdk-shims/dpi.js","@tauri-apps/plugin-dialog":"./sdk-shims/plugin-dialog.js"}}
     </script>
     <link rel="stylesheet" href="bridge.css" />
+    <link rel="stylesheet" href="skin.css" />
+    <link rel="stylesheet" href="file-icons.css" />
 `;
 
 function copyFile(source, target) {
@@ -74,7 +76,7 @@ export function buildWeb(directory = root) {
   for (const file of ['index.html', 'main.js', 'styles.css', 'logo.png']) {
     if (!fs.existsSync(path.join(upstream, file))) throw new Error('upstreamUiMissing: ' + file);
   }
-  for (const file of ['host-bridge.js', 'dialogs.js', 'tabs.js', 'bridge.css']) {
+  for (const file of ['host-bridge.js', 'dialogs.js', 'tabs.js', 'bridge.css', 'skin.css', 'skin.js', 'file-icons.css', 'context-menu.js']) {
     if (!fs.existsSync(path.join(shell, file))) throw new Error('shellOverlayMissing: ' + file);
   }
   if (!fs.existsSync(path.join(sdk, 'index.js'))) throw new Error('sdkDistMissing');
@@ -88,7 +90,7 @@ export function buildWeb(directory = root) {
   }
   const distMainPath = path.join(dist, 'main.js');
   fs.writeFileSync(distMainPath, applyMainPatch(fs.readFileSync(distMainPath, 'utf8')));
-  for (const file of ['host-bridge.js', 'dialogs.js', 'tabs.js', 'bridge.css']) {
+  for (const file of ['host-bridge.js', 'dialogs.js', 'tabs.js', 'bridge.css', 'skin.css', 'skin.js', 'file-icons.css', 'context-menu.js']) {
     copyFile(path.join(shell, file), path.join(dist, file));
   }
   copyTree(path.join(shell, 'sdk-shims'), path.join(dist, 'sdk-shims'));
@@ -105,7 +107,9 @@ export function buildWeb(directory = root) {
   html = html.replace('</head>', IMPORT_MAP + '  </head>');
   html = html.replace(
     '<script src="main.js"></script>',
-    bridgeTag + '    <script src="main.js"></script>\n' + '    <script src="tabs.js"></script>'
+      bridgeTag + '    <script src="main.js"></script>\n' +
+      '    <script src="tabs.js"></script>\n' + '    <script src="skin.js"></script>\n' +
+      '    <script src="context-menu.js"></script>'
   );
   fs.writeFileSync(path.join(dist, 'index.html'), html);
 
@@ -117,6 +121,18 @@ export function buildWeb(directory = root) {
   }
   if (built.indexOf('tabs.js') < built.indexOf('<script src="main.js"')) {
     throw new Error('tabsOrderInvalid');
+  }
+  if (built.indexOf('skin.js') < built.indexOf('tabs.js')) {
+    throw new Error('skinOrderInvalid');
+  }
+  if (built.indexOf('context-menu.js') < built.indexOf('skin.js')) {
+    throw new Error('contextMenuOrderInvalid');
+  }
+  if (built.indexOf('skin.css') < built.indexOf('bridge.css')) {
+    throw new Error('skinCssOrderInvalid');
+  }
+  if (built.indexOf('file-icons.css') < built.indexOf('skin.css')) {
+    throw new Error('fileIconsCssOrderInvalid');
   }
   if (!fs.existsSync(path.join(dist, 'sdk/index.js')) || !fs.existsSync(path.join(dist, 'sdk/runtime.js'))) {
     throw new Error('sdkCopyIncomplete');
